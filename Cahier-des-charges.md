@@ -7,6 +7,7 @@
 ## Encadrant du projet
 
 - **David Grunenwald** - [david.grunenwald@he-arc.ch](mailto:david.grunenwald@he-arc.ch)
+- **Rajinth Ravindranathan** - [rajinth.ravindranathan@he-arc.ch](mailto:rajinth.ravindranathan@he-arc.ch)
 
 ## Contexte du projet
 Ce projet s'inscrit dans le cadre du cours *3251.3 - Développement web I*. Nous avons l'opportunité de développer une application web de notre choix. L'application que nous proposons, intitulée **T-Caps**, vise à permettre le partage de capsules temporelles numériques avec ses proches.
@@ -33,8 +34,8 @@ Ce projet nous offre l'occasion de renforcer nos compétences en développement 
 - Frontend réalisé avec Blade.
 
 ## Délais à respecter
-- **Semaine 44** : Rendu intermédiaire.
-- **Semaine 51** : Présentation finale.
+- **Semaine 44 Jeudi 31.10.2024** : Rendu intermédiaire. 
+- **Semaine 51 Jeudi 19.12.2024 avant 8h15** : Présentation finale. 
 
 ## Références (état de l’art)
 
