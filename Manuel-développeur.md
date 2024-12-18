@@ -34,7 +34,7 @@ Toutes les bibliothèques et dépendances utilisées sont listées dans les fich
 ## Implémentation  
 
 ### Gestion des utilisateurs  
-Pour la gestion des utilisateurs, Laravel propose le package **Laravel Breeze**, qui permet d’implémenter facilement une gestion utilisateur de base. Ce package a été utilisé pour créer une implémentation simple basée sur le modèle MVC.  
+Pour la gestion des utilisateurs, Laravel propose le package [**Laravel Breeze**](https://laravel.com/docs/11.x/starter-kits#laravel-breeze), qui permet d’implémenter facilement une gestion utilisateur de base. Ce package a été utilisé pour créer une implémentation simple basée sur le modèle MVC.  
 
 ### Base de données  
 Voici le schéma de la base de données :  
