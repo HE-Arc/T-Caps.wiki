@@ -39,7 +39,7 @@ Pour la gestion des utilisateurs, Laravel propose le package [**Laravel Breeze**
 ### Base de données  
 Voici le schéma de la base de données :  
 
-[Insérez le schéma ici]  
+![Schéma base de données](https://github.com/HE-Arc/T-Caps/blob/main/documentation/conception/DB_schema/db.png?raw=true) 
 
 ---
 
@@ -48,6 +48,8 @@ Voici le schéma de la base de données :
 - **Modèles** : `app/models`  
 - **Vues** : `resources/views`  
 - **Routes** : `routes`  
+- **Médias** : `public/source`
+- **Photo de profile** : `public/storage/avatar`
 
 ---
 
