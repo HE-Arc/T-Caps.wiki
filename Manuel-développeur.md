@@ -48,7 +48,7 @@ Voici le schéma de la base de données :
 - **Modèles** : `app/models`  
 - **Vues** : `resources/views`  
 - **Routes** : `routes`  
-- **Médias** : `public/source`
+- **Médias uploader dans l'application par les utilisateurs** : `public/source/media`
 - **Photo de profile** : `public/storage/avatar`
 
 ---
